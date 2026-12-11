@@ -2,9 +2,8 @@
 
 ![نقشهٔ متحرک مسیر داده‌های فروش و موجودی راهکاران](docs/media/datalens.gif)
 
-[English](README.en.md) · [ویدیوی 4K](docs/media/datalens.mp4) · [منبع انیمیشن](tools/render_hero.py) · [مجوز MIT](LICENSE)
 
-نسخهٔ **sdaryan**، بر پایهٔ [Rahkaran_Data_crowl اثر hoseinBI](https://github.com/hoseinBI/Rahkaran_Data_crowl/tree/f3bb1ac6c39c39dfe7a93c9433f09f5f1100267d). ابزار گزارش‌گیری برای کاربری که از قبل اجازهٔ دریافت خروجی Excel از راهکاران را دارد. این پروژه SDK یا وب‌سرویس نیست؛ Chrome فرم گزارش را باز می‌کند، خروجی در SQLite ذخیره می‌شود و اسکریپت‌های گزارش‌ساز فایل PDF یا PNG می‌سازند.
+ابزار گزارش‌گیری برای کاربری که از قبل اجازهٔ دریافت خروجی Excel از راهکاران را دارد. این پروژه SDK یا وب‌سرویس نیست؛ Chrome فرم گزارش را باز می‌کند، خروجی در SQLite ذخیره می‌شود و اسکریپت‌های گزارش‌ساز فایل PDF یا PNG می‌سازند.
 
 ## شروع بدون دسترسی به ERP
 
